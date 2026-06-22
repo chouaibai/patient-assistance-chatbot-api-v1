@@ -1,0 +1,5 @@
+# Optional local Whisper speech-to-text support for POST /api/analyze-voice.
+# Install only if you want voice transcription. Whisper may also require FFmpeg.
+# pip install -r requirements-voice.txt
+openai-whisper>=20231117
+imageio-ffmpeg>=0.6,<1.0

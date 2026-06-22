@@ -1,0 +1,53 @@
+from __future__ import annotations
+
+import requests
+import streamlit as st
+
+
+API_URL = "http://127.0.0.1:8000/api/analyze"
+
+EXAMPLES = {
+    "French": "avez-vous amoxicilline 500mg ?",
+    "Darija": "bghit 2 boites doliprane",
+    "Arabic": "بغيت دواء للسخانة",
+}
+
+
+st.set_page_config(
+    page_title="Arabic/Darija Patient Assistance Chatbot",
+    layout="centered",
+)
+
+st.title("Arabic/Darija Patient Assistance Chatbot API")
+st.caption("Rule-based NLP demo for structuring medication-related requests.")
+
+if "text" not in st.session_state:
+    st.session_state.text = EXAMPLES["Darija"]
+
+cols = st.columns(len(EXAMPLES))
+for index, (label, example) in enumerate(EXAMPLES.items()):
+    with cols[index]:
+        if st.button(label, use_container_width=True):
+            st.session_state.text = example
+
+text = st.text_area(
+    "Patient request",
+    key="text",
+    height=120,
+    placeholder="Example: bghit 2 boites doliprane",
+)
+
+if st.button("Analyze request", type="primary", use_container_width=True):
+    if not text.strip():
+        st.warning("Please enter a request first.")
+    else:
+        try:
+            response = requests.post(API_URL, json={"text": text}, timeout=10)
+            response.raise_for_status()
+        except requests.RequestException as exc:
+            st.error(f"Could not reach the API at {API_URL}. Start FastAPI first. Details: {exc}")
+        else:
+            result = response.json()
+            st.subheader("Structured JSON")
+            st.json(result)
+            st.info(result.get("safety_notice", "This system does not provide medical advice."))

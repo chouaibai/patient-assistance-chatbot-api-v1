@@ -1,0 +1,702 @@
+[
+  {
+    "id": "MED001",
+    "canonical_name": "Doliprane",
+    "aliases": ["doliprane", "doliprane", "dolipran", "doli", "dolyprane", "دوليبران", "دوليبرين", "دوليبران"],
+    "common_forms": ["tablet", "syrup", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED002",
+    "canonical_name": "Paracetamol",
+    "aliases": ["paracetamol", "paracétamol", "paracetamole", "paracetamol", "parasetamol", "باراسيتامول", "براسيتامول", "باراسيطامول"],
+    "common_forms": ["tablet", "syrup", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED003",
+    "canonical_name": "Amoxicilline",
+    "aliases": ["amoxicilline", "amoxicillin", "amoxiciline", "amoxiline", "amox", "amoksisilin", "أموكسيسيلين", "اموكسيسيلين", "اموكسيلين", "أمكسيسيلين"],
+    "common_forms": ["tablet", "capsule", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED004",
+    "canonical_name": "Ibuprofene",
+    "aliases": ["ibuprofene", "ibuprofène", "ibuprofen", "ibuprofenee", "ايبوبروفين", "إيبوبروفين", "ايبروفين"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED005",
+    "canonical_name": "Augmentin",
+    "aliases": ["augmentin", "augmantin", "ogmentin", "اوجمنتين", "أوجمنتين", "اوكمنتين"],
+    "common_forms": ["tablet", "syrup", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED006",
+    "canonical_name": "Efferalgan",
+    "aliases": ["efferalgan", "eferalgan", "efferalgan", "إيفيرالغان", "ايفيرالغان", "افرالغان"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED007",
+    "canonical_name": "Dafalgan",
+    "aliases": ["dafalgan", "dafalgan", "دافالغان", "دافالكان", "دافالجان"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED008",
+    "canonical_name": "Smecta",
+    "aliases": ["smecta", "smekta", "سمكتا", "سميكتا", "سميكتا"],
+    "common_forms": ["sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED009",
+    "canonical_name": "Gaviscon",
+    "aliases": ["gaviscon", "gaviskon", "غافيسكون", "جافيسكون", "غافيسقون"],
+    "common_forms": ["syrup", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED010",
+    "canonical_name": "Spasfon",
+    "aliases": ["spasfon", "spasphone", "سباسفون", "سباسفان", "سباسفون"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED011",
+    "canonical_name": "Ventoline",
+    "aliases": ["ventoline", "ventolin", "vantoline", "فنتولين", "فينتولين", "فانتولين"],
+    "common_forms": ["spray"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED012",
+    "canonical_name": "Aspegic",
+    "aliases": ["aspegic", "aspégic", "aspejic", "اسبيجيك", "أسبجيك", "اسبجيك"],
+    "common_forms": ["sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED013",
+    "canonical_name": "Fervex",
+    "aliases": ["fervex", "fervaks", "فيرفكس", "فرفكس", "فيرفاكس"],
+    "common_forms": ["sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED014",
+    "canonical_name": "Rhinofluimucil",
+    "aliases": ["rhinofluimucil", "rhinofluimucile", "rinofluimucil", "رينوفلويموسيل", "رينوفلويميسيل", "رينوفليوميسيل"],
+    "common_forms": ["spray", "drops"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED015",
+    "canonical_name": "Aerius",
+    "aliases": ["aerius", "erius", "aerius sirop", "إيريوس", "ايريوس", "إريوس"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED016",
+    "canonical_name": "Maalox",
+    "aliases": ["maalox", "malox", "مالوكس", "مالوكس", "مالوكس"],
+    "common_forms": ["tablet", "syrup", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED017",
+    "canonical_name": "Clamoxyl",
+    "aliases": ["clamoxyl", "klamoxyl", "clamoxile", "كلاموكسيل", "كلاموكسيل", "كلاموكسيل"],
+    "common_forms": ["capsule", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED018",
+    "canonical_name": "Nurofen",
+    "aliases": ["nurofen", "nurofene", "نوروفين", "نيروفين"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED019",
+    "canonical_name": "Advil",
+    "aliases": ["advil", "adville", "أدفيل", "ادفيل"],
+    "common_forms": ["tablet", "capsule", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED020",
+    "canonical_name": "Flagyl",
+    "aliases": ["flagyl", "flajyl", "فلاجيل", "فلاجيل"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED021",
+    "canonical_name": "Imodium",
+    "aliases": ["imodium", "immodium", "ايموديوم", "إيموديوم"],
+    "common_forms": ["capsule", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED022",
+    "canonical_name": "Omeprazole",
+    "aliases": ["omeprazole", "omeprazol", "omeprazolee", "أوميبرازول", "اوميبرازول", "أومبرازول"],
+    "common_forms": ["capsule", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED023",
+    "canonical_name": "Esomeprazole",
+    "aliases": ["esomeprazole", "esomeprazol", "إيزوميبرازول", "ايزوميبرازول"],
+    "common_forms": ["capsule", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED024",
+    "canonical_name": "Levothyrox",
+    "aliases": ["levothyrox", "levothyroxe", "ليفوتيروكس", "ليفوتيروكس"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED025",
+    "canonical_name": "Solupred",
+    "aliases": ["solupred", "soluprede", "سولوبريد", "صولوبريد"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED026",
+    "canonical_name": "Maxilase",
+    "aliases": ["maxilase", "maxylase", "ماكسيلاز", "مكسيلاز"],
+    "common_forms": ["syrup", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED027",
+    "canonical_name": "Toplexil",
+    "aliases": ["toplexil", "toplexyl", "توبليكسيل", "توبلكسيل"],
+    "common_forms": ["syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED028",
+    "canonical_name": "Hextril",
+    "aliases": ["hextril", "hextryle", "هيكستريل", "هكستريل"],
+    "common_forms": ["spray", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED029",
+    "canonical_name": "Biseptine",
+    "aliases": ["biseptine", "bisseptine", "بيسبتين", "بيسبتين"],
+    "common_forms": ["spray", "drops"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED030",
+    "canonical_name": "Betadine",
+    "aliases": ["betadine", "betadin", "بيتادين", "بتادين"],
+    "common_forms": ["spray", "cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED031",
+    "canonical_name": "Physiomer",
+    "aliases": ["physiomer", "fisiomer", "physiomeres", "فيزيومير", "فيزيومير"],
+    "common_forms": ["spray", "drops"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED032",
+    "canonical_name": "Claritine",
+    "aliases": ["claritine", "claritin", "klaritine", "كلاريتين", "كلاريتين"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED033",
+    "canonical_name": "Zyrtec",
+    "aliases": ["zyrtec", "zirtec", "زيرتيك", "زيرتاك"],
+    "common_forms": ["tablet", "drops", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED034",
+    "canonical_name": "Telfast",
+    "aliases": ["telfast", "telfaste", "تلفاست", "تيلفاست"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED035",
+    "canonical_name": "Forlax",
+    "aliases": ["forlax", "forlaxe", "فورلاكس", "فورلاكس"],
+    "common_forms": ["sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED036",
+    "canonical_name": "Microlax",
+    "aliases": ["microlax", "micro lax", "ميكرولاكس", "ميكرولاكس"],
+    "common_forms": ["drops"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED037",
+    "canonical_name": "Glucophage",
+    "aliases": ["glucophage", "glucofage", "جلوكوفاج", "كلوكوفاج"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED038",
+    "canonical_name": "Diamicron",
+    "aliases": ["diamicron", "diamicrone", "دياميكرون", "ديامكرون"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED039",
+    "canonical_name": "Amlor",
+    "aliases": ["amlor", "amlore", "املور", "أملور"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED040",
+    "canonical_name": "Daflon",
+    "aliases": ["daflon", "daflone", "دافلون", "دافلون"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED041",
+    "canonical_name": "Xyzall",
+    "aliases": ["xyzall", "xyzal", "زيزال", "كسيزال"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED042",
+    "canonical_name": "Deslor",
+    "aliases": ["deslor", "deslore", "ديسلور", "ديسلور"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED043",
+    "canonical_name": "Biafine",
+    "aliases": ["biafine", "biafin", "بيافين", "بيافين"],
+    "common_forms": ["cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED044",
+    "canonical_name": "Cicalfate",
+    "aliases": ["cicalfate", "cicalfat", "سيكالفات", "سيكالفات"],
+    "common_forms": ["cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED045",
+    "canonical_name": "Bepanthen",
+    "aliases": ["bepanthen", "bepanthene", "بيبانتين", "بيبانتين"],
+    "common_forms": ["cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED046",
+    "canonical_name": "Voltarene",
+    "aliases": ["voltarene", "voltaren", "فولتارين", "فولتارين"],
+    "common_forms": ["cream", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED047",
+    "canonical_name": "Ketum",
+    "aliases": ["ketum", "ketoum", "كيتوم", "كيتوم"],
+    "common_forms": ["cream", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED048",
+    "canonical_name": "Buscopan",
+    "aliases": ["buscopan", "buscopane", "بسكوبان", "بوسكوبان"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED049",
+    "canonical_name": "Motilium",
+    "aliases": ["motilium", "motiliom", "موتيليوم", "موتيليوم"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED050",
+    "canonical_name": "Duphalac",
+    "aliases": ["duphalac", "dufalac", "دوفالاك", "ديفالاك"],
+    "common_forms": ["syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED051",
+    "canonical_name": "Ultra Levure",
+    "aliases": ["ultra levure", "ultralevure", "ultra levur", "ألترا ليفيور", "ألترا ليفير"],
+    "common_forms": ["capsule", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED052",
+    "canonical_name": "Lacteol",
+    "aliases": ["lacteol", "lacteole", "لاكتيول", "لاكتيول"],
+    "common_forms": ["sachet", "capsule"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED053",
+    "canonical_name": "Exomuc",
+    "aliases": ["exomuc", "exomuk", "اكسوموك", "اكسوموك"],
+    "common_forms": ["sachet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED054",
+    "canonical_name": "Mucomyst",
+    "aliases": ["mucomyst", "mukomyst", "ميكوميست", "موكوميست"],
+    "common_forms": ["sachet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED055",
+    "canonical_name": "Bronchokod",
+    "aliases": ["bronchokod", "bronchocod", "برونشوكود", "برونكوكود"],
+    "common_forms": ["syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED056",
+    "canonical_name": "Otrivine",
+    "aliases": ["otrivine", "otrivin", "أوتريفين", "اوتريفين"],
+    "common_forms": ["spray", "drops"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED057",
+    "canonical_name": "Nasacort",
+    "aliases": ["nasacort", "nasacorte", "نازاكورت", "ناسكورت"],
+    "common_forms": ["spray"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED058",
+    "canonical_name": "Zithromax",
+    "aliases": ["zithromax", "zitromax", "زيثروماكس", "زيثروماكس"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED059",
+    "canonical_name": "Claventin",
+    "aliases": ["claventin", "klaventin", "كلافنتين", "كلافونتين"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED060",
+    "canonical_name": "Imigrane",
+    "aliases": ["imigrane", "imigran", "إيميغران", "ايميغران"],
+    "common_forms": ["tablet", "spray"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED061",
+    "canonical_name": "Gelofen",
+    "aliases": ["gelofen", "jelofen", "جيلوفين", "جيلوفان"],
+    "common_forms": ["capsule", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED062",
+    "canonical_name": "Panadol",
+    "aliases": ["panadol", "panadole", "بانادول", "بانادول"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED063",
+    "canonical_name": "CoDoliprane",
+    "aliases": ["codoliprane", "co doliprane", "كو دوليبران", "كودوليبران"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED064",
+    "canonical_name": "Cetamol",
+    "aliases": ["cetamol", "setamol", "سيتامول", "سيتامول"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED065",
+    "canonical_name": "Algifene",
+    "aliases": ["algifene", "algifen", "الجيفين", "الجيفان"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED066",
+    "canonical_name": "Aspirine",
+    "aliases": ["aspirine", "aspirin", "aspirinee", "أسبرين", "اسبرين"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED067",
+    "canonical_name": "CardioAspirine",
+    "aliases": ["cardioaspirine", "cardio aspirine", "كارديو اسبرين", "كارديوأسبرين"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED068",
+    "canonical_name": "Solupred Oro",
+    "aliases": ["solupred oro", "solupredoro", "سولوبريد اورو", "سولوبريد أورو"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED069",
+    "canonical_name": "Prednisone",
+    "aliases": ["prednisone", "prednizone", "بريدنيزون", "بريدنيزول"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED070",
+    "canonical_name": "Cortis",
+    "aliases": ["cortis", "kortis", "كورتيس", "كورتيز"],
+    "common_forms": ["cream", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED071",
+    "canonical_name": "Fucidine",
+    "aliases": ["fucidine", "fusidine", "فيوسيدين", "فيوسيدين"],
+    "common_forms": ["cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED072",
+    "canonical_name": "Econazole",
+    "aliases": ["econazole", "econazol", "ايكونازول", "إيكونازول"],
+    "common_forms": ["cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED073",
+    "canonical_name": "Canesten",
+    "aliases": ["canesten", "kanesten", "كانيستين", "كانستين"],
+    "common_forms": ["cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED074",
+    "canonical_name": "Lamisil",
+    "aliases": ["lamisil", "lamizil", "لاميزيل", "لاميسيل"],
+    "common_forms": ["cream", "spray"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED075",
+    "canonical_name": "Cétirizine",
+    "aliases": ["cetirizine", "cétirizine", "setirizine", "سيتيريزين", "سيتريزين"],
+    "common_forms": ["tablet", "syrup", "drops"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED076",
+    "canonical_name": "Loratadine",
+    "aliases": ["loratadine", "loratadin", "لوراتادين", "لوراتادين"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED077",
+    "canonical_name": "Montelukast",
+    "aliases": ["montelukast", "montelucast", "مونتيلوكاست", "مونتي لوكاست"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED078",
+    "canonical_name": "Singulair",
+    "aliases": ["singulair", "singulaire", "سينجولير", "سانجولير"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED079",
+    "canonical_name": "Mopral",
+    "aliases": ["mopral", "moprale", "موبرال", "موبرال"],
+    "common_forms": ["capsule"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED080",
+    "canonical_name": "Inexium",
+    "aliases": ["inexium", "inexiom", "إنيكسيوم", "اينكسيوم"],
+    "common_forms": ["tablet", "capsule"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED081",
+    "canonical_name": "Gastal",
+    "aliases": ["gastal", "gastal", "جاستال", "كاستال"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED082",
+    "canonical_name": "Polysilane",
+    "aliases": ["polysilane", "polysilan", "بوليسيلاين", "بوليسيلاين"],
+    "common_forms": ["gel", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED083",
+    "canonical_name": "Imosec",
+    "aliases": ["imosec", "يموسيك", "إيموسيك"],
+    "common_forms": ["capsule"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED084",
+    "canonical_name": "Ercéfuryl",
+    "aliases": ["ercefuryl", "ercefuril", "ercifuryl", "ارسيفوريل", "ارسي فوريل"],
+    "common_forms": ["capsule", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED085",
+    "canonical_name": "Tiorfan",
+    "aliases": ["tiorfan", "tiorfane", "تيورفان", "تيورفان"],
+    "common_forms": ["sachet", "capsule"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED086",
+    "canonical_name": "Dolodent",
+    "aliases": ["dolodent", "dolodante", "دولودونت", "دولودانت"],
+    "common_forms": ["gel"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED087",
+    "canonical_name": "Miconal",
+    "aliases": ["miconal", "ميكونال", "ميكونال"],
+    "common_forms": ["gel", "cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED088",
+    "canonical_name": "Daktarin",
+    "aliases": ["daktarin", "daktarine", "داكتارين", "داكتارين"],
+    "common_forms": ["gel", "cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED089",
+    "canonical_name": "Hexalyse",
+    "aliases": ["hexalyse", "hexalyse", "هيكزاليس", "هيكساليس"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED090",
+    "canonical_name": "Strepsils",
+    "aliases": ["strepsils", "strepsil", "ستريبسيلز", "ستربسيلز"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED091",
+    "canonical_name": "Lysopaine",
+    "aliases": ["lysopaine", "lysopain", "ليزوباين", "ليزوبين"],
+    "common_forms": ["tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED092",
+    "canonical_name": "Drill",
+    "aliases": ["drill", "dril", "دريل", "دريل"],
+    "common_forms": ["tablet", "syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED093",
+    "canonical_name": "Humex",
+    "aliases": ["humex", "umex", "هيوميكس", "هوميكس"],
+    "common_forms": ["syrup", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED094",
+    "canonical_name": "Actifed",
+    "aliases": ["actifed", "actifedd", "اكتيفيد", "أكتيفيد"],
+    "common_forms": ["syrup", "tablet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED095",
+    "canonical_name": "Rinathiol",
+    "aliases": ["rinathiol", "rinathiol", "ريناثيول", "ريناتيول"],
+    "common_forms": ["syrup"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED096",
+    "canonical_name": "Maxidrol",
+    "aliases": ["maxidrol", "maxidrole", "ماكسيدرول", "ماكسيدرول"],
+    "common_forms": ["drops"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED097",
+    "canonical_name": "Sterdex",
+    "aliases": ["sterdex", "ستيرديكس", "ستردكس"],
+    "common_forms": ["drops", "cream"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED098",
+    "canonical_name": "Tobradex",
+    "aliases": ["tobradex", "tobradeks", "توبراديكس", "توبرادكس"],
+    "common_forms": ["drops"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED099",
+    "canonical_name": "Vitamine C",
+    "aliases": ["vitamine c", "vitamin c", "فيتامين س", "فيتامين c"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  },
+  {
+    "id": "MED100",
+    "canonical_name": "Magne B6",
+    "aliases": ["magne b6", "magné b6", "magneb6", "ماغني b6", "ماغني بي 6"],
+    "common_forms": ["tablet", "sachet"],
+    "notes": "demo only"
+  }
+]

@@ -1,0 +1,248 @@
+[
+  {
+    "id": "darija_doliprane_quantity",
+    "text": "bghit 2 boites doliprane",
+    "expected": {
+      "language": "darija_french_mixed",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Doliprane",
+        "quantity": 2,
+        "unit": "boite"
+      }
+    }
+  },
+  {
+    "id": "french_amoxicilline_availability_dosage",
+    "text": "avez-vous amoxicilline 500mg ?",
+    "expected": {
+      "language": "french",
+      "intent": "availability_question",
+      "entities": {
+        "medicine_name": "Amoxicilline",
+        "dosage": "500mg"
+      }
+    }
+  },
+  {
+    "id": "arabic_fever_symptom",
+    "text": "بغيت دواء للسخانة",
+    "expected": {
+      "language": "arabic_or_darija",
+      "intent": "symptom_request",
+      "entities": {
+        "medicine_name": null,
+        "symptom": "fever"
+      }
+    }
+  },
+  {
+    "id": "darija_paracetamol_tablets",
+    "text": "3 qras paracetamol",
+    "expected": {
+      "language": "darija_french_mixed",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Paracetamol",
+        "quantity": 3,
+        "unit": "qras",
+        "form": "tablet"
+      }
+    }
+  },
+  {
+    "id": "french_doliprane_request",
+    "text": "je veux 2 boites de doliprane",
+    "expected": {
+      "language": "french",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Doliprane",
+        "quantity": 2,
+        "unit": "boite"
+      }
+    }
+  },
+  {
+    "id": "darija_augmentin_syrup_availability",
+    "text": "wach kayn augmentin sirop",
+    "expected": {
+      "language": "darija_french_mixed",
+      "intent": "availability_question",
+      "entities": {
+        "medicine_name": "Augmentin",
+        "form": "syrup"
+      }
+    }
+  },
+  {
+    "id": "arabic_amoxicilline_availability_strength_number",
+    "text": "هل يوجد أموكسيسيلين 500",
+    "expected": {
+      "language": "arabic_or_darija",
+      "intent": "availability_question",
+      "entities": {
+        "medicine_name": "Amoxicilline",
+        "quantity": null,
+        "dosage": null
+      }
+    }
+  },
+  {
+    "id": "french_cough_syrup_symptom",
+    "text": "je cherche sirop pour la toux",
+    "expected": {
+      "language": "french",
+      "intent": "symptom_request",
+      "entities": {
+        "medicine_name": null,
+        "form": "syrup",
+        "symptom": "cough"
+      }
+    }
+  },
+  {
+    "id": "arabic_doliprane_two_boxes",
+    "text": "بغيت علبتين من دوليبران",
+    "expected": {
+      "language": "arabic_or_darija",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Doliprane",
+        "quantity": 2,
+        "unit": "boite"
+      }
+    }
+  },
+  {
+    "id": "darija_ventoline_spray_availability",
+    "text": "kayn ventoline spray ?",
+    "expected": {
+      "language": "darija_french_mixed",
+      "intent": "availability_question",
+      "entities": {
+        "medicine_name": "Ventoline",
+        "form": "spray"
+      }
+    }
+  },
+  {
+    "id": "french_smecta_sachet",
+    "text": "je veux smecta sachet",
+    "expected": {
+      "language": "french",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Smecta",
+        "form": "sachet"
+      }
+    }
+  },
+  {
+    "id": "darija_fervex_simple",
+    "text": "bghit fervex",
+    "expected": {
+      "language": "darija_french_mixed",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Fervex"
+      }
+    }
+  },
+  {
+    "id": "arabic_maalox_availability",
+    "text": "هل كاين مالوكس",
+    "expected": {
+      "language": "arabic_or_darija",
+      "intent": "availability_question",
+      "entities": {
+        "medicine_name": "Maalox"
+      }
+    }
+  },
+  {
+    "id": "french_pain_cream_symptom",
+    "text": "je cherche crème douleur",
+    "expected": {
+      "language": "french",
+      "intent": "symptom_request",
+      "entities": {
+        "medicine_name": null,
+        "form": "cream",
+        "symptom": "pain"
+      }
+    }
+  },
+  {
+    "id": "darija_ibuprofene_dosage_question",
+    "text": "ch7al dosage dyal ibuprofene 400mg",
+    "expected": {
+      "language": "darija_french_mixed",
+      "intent": "dosage_or_form_question",
+      "entities": {
+        "medicine_name": "Ibuprofene",
+        "dosage": "400mg"
+      }
+    }
+  },
+  {
+    "id": "whisper_like_doliprane_request",
+    "text": "Brejus, deux boata, dolyprane.",
+    "expected": {
+      "language": "darija_french_mixed",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Doliprane",
+        "quantity": 2,
+        "unit": "boite"
+      }
+    }
+  },
+  {
+    "id": "french_omeprazole_dosage",
+    "text": "je veux omeprazole 20mg",
+    "expected": {
+      "language": "french",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Omeprazole",
+        "dosage": "20mg"
+      }
+    }
+  },
+  {
+    "id": "arabic_claritine_syrup",
+    "text": "بغيت كلاريتين شراب",
+    "expected": {
+      "language": "arabic_or_darija",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Claritine",
+        "form": "syrup"
+      }
+    }
+  },
+  {
+    "id": "darija_glucophage_availability",
+    "text": "wach kayn glucophage",
+    "expected": {
+      "language": "darija_french_mixed",
+      "intent": "availability_question",
+      "entities": {
+        "medicine_name": "Glucophage"
+      }
+    }
+  },
+  {
+    "id": "fuzzy_doliprane_typo",
+    "text": "je veux doliprann 500mg",
+    "expected": {
+      "language": "french",
+      "intent": "medication_request",
+      "entities": {
+        "medicine_name": "Doliprane",
+        "dosage": "500mg"
+      }
+    }
+  }
+]
