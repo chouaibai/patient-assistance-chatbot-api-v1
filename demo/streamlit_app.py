@@ -5,6 +5,7 @@ import streamlit as st
 
 
 API_URL = "http://127.0.0.1:8000/api/analyze"
+API_VOICE_URL = "http://127.0.0.1:8000/api/analyze-voice"
 
 EXAMPLES = {
     "French": "avez-vous amoxicilline 500mg ?",
@@ -37,9 +38,25 @@ text = st.text_area(
     placeholder="Example: bghit 2 boites doliprane",
 )
 
+audio_value = st.audio_input("Record a voice request")
+
 if st.button("Analyze request", type="primary", use_container_width=True):
-    if not text.strip():
-        st.warning("Please enter a request first.")
+    if audio_value is not None:
+        try:
+            files = {"file": ("audio.wav", audio_value, "audio/wav")}
+            response = requests.post(API_VOICE_URL, files=files, timeout=30)
+            if response.status_code == 501:
+                st.error("Voice feature is not installed on the server. Please check requirements-voice.txt")
+            else:
+                response.raise_for_status()
+                result = response.json()
+                st.subheader("Structured JSON (Voice)")
+                st.json(result)
+                st.info(result.get("safety_notice", "This system does not provide medical advice."))
+        except requests.RequestException as exc:
+            st.error(f"Could not reach the API at {API_VOICE_URL}. Start FastAPI first. Details: {exc}")
+    elif not text.strip():
+        st.warning("Please enter a request first or record audio.")
     else:
         try:
             response = requests.post(API_URL, json={"text": text}, timeout=10)
