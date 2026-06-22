@@ -38,17 +38,23 @@ text = st.text_area(
     placeholder="Example: bghit 2 boites doliprane",
 )
 
-audio_value = st.audio_input("Record a voice request")
+st.write("---")
+st.write("### Or use Voice")
+audio_file = st.file_uploader("Upload an audio file", type=["wav", "mp3", "m4a", "ogg", "flac"])
+audio_record = st.audio_input("Or record directly")
+
+audio_value = audio_file if audio_file is not None else audio_record
 
 if st.button("Analyze request", type="primary", use_container_width=True):
     if audio_value is not None:
         try:
-            files = {"file": ("audio.wav", audio_value, "audio/wav")}
+            files = {"file": (audio_value.name, audio_value.getvalue(), audio_value.type)}
             response = requests.post(API_VOICE_URL, files=files, timeout=30)
             if response.status_code == 501:
                 st.error("Voice feature is not installed on the server. Please check requirements-voice.txt")
+            elif not response.ok:
+                st.error(f"API Error ({response.status_code}): {response.text}")
             else:
-                response.raise_for_status()
                 result = response.json()
                 st.subheader("Structured JSON (Voice)")
                 st.json(result)
@@ -60,11 +66,12 @@ if st.button("Analyze request", type="primary", use_container_width=True):
     else:
         try:
             response = requests.post(API_URL, json={"text": text}, timeout=10)
-            response.raise_for_status()
+            if not response.ok:
+                st.error(f"API Error ({response.status_code}): {response.text}")
+            else:
+                result = response.json()
+                st.subheader("Structured JSON")
+                st.json(result)
+                st.info(result.get("safety_notice", "This system does not provide medical advice."))
         except requests.RequestException as exc:
             st.error(f"Could not reach the API at {API_URL}. Start FastAPI first. Details: {exc}")
-        else:
-            result = response.json()
-            st.subheader("Structured JSON")
-            st.json(result)
-            st.info(result.get("safety_notice", "This system does not provide medical advice."))
